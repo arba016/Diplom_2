@@ -1,0 +1,1 @@
+{"uuid": "fff867ff-b89b-4c96-a11a-f8706f2571ff", "befores": [{"name": "edit_type", "status": "passed", "start": 1782070965095, "stop": 1782070965095}], "afters": [{"name": "edit_type::<lambda>", "start": 1782070965304}], "start": 1782070965095, "stop": 1782070965304}
